@@ -61,13 +61,13 @@ body {
   color: white;
   border: none;
   outline: none;
-  width: 130px;
+  width: 160px;
   height: 36px;
   display: flex;
   align-items: center;
   justify-content: center;
   border-radius: 6px;
-  font-size: 18px;
+  font-size: 16px;
 }
 .button-two {
   background-color: rgb(176, 64, 73);
@@ -80,7 +80,7 @@ body {
   align-items: center;
   justify-content: center;
   border-radius: 6px;
-  font-size: 18px;
+  font-size: 16px;
 }
 
 .answer {
@@ -101,14 +101,14 @@ body {
   color: rgb(53, 111, 172);
   border: none;
   outline: none;
-  width: 130px;
+  width: 160px;
   height: 36px;
   display: flex;
   align-items: center;
   justify-content: center;
   border-radius: 6px;
   margin: 30px 50px;
-  font-size: 18px;
+  font-size: 16px;
 }
 
 
