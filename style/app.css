@@ -1,0 +1,113 @@
+
+
+body {
+  background: #0F2027;  /* fallback for old browsers */
+  background: -webkit-linear-gradient(to right, #2C5364, #203A43, #0F2027);  /* Chrome 10-25, Safari 5.1-6 */
+  background: linear-gradient(to right, #2C5364, #203A43, #0F2027); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+  padding: 10px;
+}
+
+.container {
+  width: full;
+  height: 800px;
+  margin: 0 auto;
+  background-color: rgba(135, 135, 135, 0.158);
+  border-radius: 16px;
+}
+
+.input {
+  margin: 16px 0;
+  border: none;
+  border-bottom: 1.5px solid rgb(132, 132, 132);
+  outline: none;
+  padding: 8px 16px;
+  background-color: #ffffff00;
+  color: white;
+
+}
+
+.input::placeholder {
+  color: rgb(214, 214, 214);
+}
+
+.input::slotted {
+  color: rgb(214, 214, 214);
+}
+
+.span-box-up {
+  margin-top: 40px;
+}
+
+.span-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-right: 40px;
+}
+
+.boxing {
+  margin-top: 100px;
+}
+
+.buttons{
+  display: flex;
+  gap: 24px;
+  margin: 16px 60px;
+}
+
+.button {
+  background-color: rgb(64, 176, 64);
+  color: white;
+  border: none;
+  outline: none;
+  width: 96px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+}
+.button-two {
+  background-color: rgb(176, 64, 73);
+  color: white;
+  border: none;
+  outline: none;
+  width: 96px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+}
+
+.answer {
+  width: 250px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  margin: 0 auto;
+}
+
+.text {
+  color: white;
+  margin-right: 20px;
+}
+
+.button-reload{
+  background-color: rgb(226, 232, 236);
+  color: rgb(53, 111, 172);
+  border: none;
+  outline: none;
+  width: 96px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  margin: 30px 50px;
+}
+
+
+
+
+
