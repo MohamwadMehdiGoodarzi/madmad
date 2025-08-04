@@ -5,6 +5,7 @@ body {
   background: -webkit-linear-gradient(to right, #2C5364, #203A43, #0F2027);  /* Chrome 10-25, Safari 5.1-6 */
   background: linear-gradient(to right, #2C5364, #203A43, #0F2027); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
   padding: 10px;
+  font-size: 20px;
 }
 
 .container {
@@ -61,11 +62,12 @@ body {
   border: none;
   outline: none;
   width: 96px;
-  height: 28px;
+  height: 36px;
   display: flex;
   align-items: center;
   justify-content: center;
   border-radius: 6px;
+  font-size: 18px;
 }
 .button-two {
   background-color: rgb(176, 64, 73);
@@ -73,11 +75,12 @@ body {
   border: none;
   outline: none;
   width: 96px;
-  height: 28px;
+  height: 36px;
   display: flex;
   align-items: center;
   justify-content: center;
   border-radius: 6px;
+  font-size: 18px;
 }
 
 .answer {
@@ -99,12 +102,13 @@ body {
   border: none;
   outline: none;
   width: 96px;
-  height: 28px;
+  height: 36px;
   display: flex;
   align-items: center;
   justify-content: center;
   border-radius: 6px;
   margin: 30px 50px;
+  font-size: 18px;
 }
 
 
